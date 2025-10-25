@@ -1,0 +1,7 @@
+{
+  "name": "4-in-1 All-in-One Utility App",
+  "description": "A versatile utility application featuring a note-taking app, a scientific calculator, a unit converter, and a QR code scanner/generator. All data is stored locally, and the app supports both light and dark modes for a comfortable user experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
